@@ -1,5 +1,16 @@
 [
   {
+    "id": "aerosmith-pro",
+    "name": "Aerosmith (Pro)",
+    "manufacturer": "Stern",
+    "manufacturerSlug": "stern",
+    "year": 2017,
+    "imageAlt": "Aerosmith (Pro) pinball machine translite",
+    "opdbId": "Gr16e-MnKEX",
+    "ipdbLink": "https://www.ipdb.org/machine.cgi?id=6370",
+    "pinballMapDateAdded": "2026-12-12"
+  },
+  {
     "id": "avengers-infinity-quest-pro",
     "name": "Avengers: Infinity Quest (Pro)",
     "manufacturer": "Stern",
@@ -10,6 +21,17 @@
     "opdbId": "Gj66P-M3dxn",
     "ipdbLink": "https://www.ipdb.org/machine.cgi?id=6754",
     "pinballMapDateAdded": "2026-08-18"
+  },
+  {
+    "id": "batman-66-premium",
+    "name": "Batman 66 (Premium)",
+    "manufacturer": "Stern",
+    "manufacturerSlug": "stern",
+    "year": 2016,
+    "imageAlt": "Batman 66 (Premium) pinball machine translite",
+    "opdbId": "GRoz4-MjBV6",
+    "ipdbLink": "https://www.ipdb.org/machine.cgi?id=6354",
+    "pinballMapDateAdded": "2026-12-12"
   },
   {
     "id": "black-knight-sword-of-rage-pro",
@@ -45,16 +67,6 @@
     "image": "https://img.opdb.org/593fd16d-2e6a-4f82-b81e-1fb2f95e565e-large.jpg",
     "opdbId": "GK1Ej-MwNZr",
     "pinballMapDateAdded": "2026-09-26"
-  },
-  {
-    "id": "fallout-le",
-    "name": "Fallout (LE)",
-    "manufacturer": "Stern",
-    "manufacturerSlug": "stern",
-    "year": 2026,
-    "imageAlt": "Fallout (LE) pinball machine translite",
-    "opdbId": "GELVv-Mx0dl-A1J25",
-    "pinballMapDateAdded": "2026-11-14"
   },
   {
     "id": "godzilla-pro",
@@ -205,18 +217,6 @@
     "opdbId": "Grx8Y-MKNe9",
     "ipdbLink": "https://www.ipdb.org/machine.cgi?id=1000",
     "pinballMapDateAdded": "2026-08-18"
-  },
-  {
-    "id": "the-simpsons-pinball-party",
-    "name": "The Simpsons Pinball Party",
-    "manufacturer": "Stern",
-    "manufacturerSlug": "stern",
-    "year": 2003,
-    "imageAlt": "The Simpsons Pinball Party pinball machine translite",
-    "image": "https://img.opdb.org/f5ac8c7b-e353-4c5e-93ee-64dadbe0db01-large.jpg",
-    "opdbId": "GRvBL-MP3Ev",
-    "ipdbLink": "https://www.ipdb.org/machine.cgi?id=4674",
-    "pinballMapDateAdded": "2026-09-16"
   },
   {
     "id": "venom-pro",
