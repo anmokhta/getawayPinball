@@ -160,18 +160,6 @@
     "pinballMapDateAdded": "2026-08-18"
   },
   {
-    "id": "south-park",
-    "name": "South Park",
-    "manufacturer": "Sega",
-    "manufacturerSlug": "sega",
-    "year": 1999,
-    "imageAlt": "South Park pinball machine translite",
-    "image": "https://img.opdb.org/f83feb7e-56bd-4128-b78c-b99deb09982d-large.jpg",
-    "opdbId": "G4qbD-MQpxv",
-    "ipdbLink": "https://www.ipdb.org/machine.cgi?id=4444",
-    "pinballMapDateAdded": "2026-08-18"
-  },
-  {
     "id": "spider-man-vault-edition",
     "name": "Spider-Man (Vault Edition)",
     "manufacturer": "Stern",
@@ -196,6 +184,17 @@
     "pinballMapDateAdded": "2026-08-18"
   },
   {
+    "id": "street-fighter-ii",
+    "name": "Street Fighter II",
+    "manufacturer": "Gottlieb",
+    "manufacturerSlug": "gottlieb",
+    "year": 1993,
+    "imageAlt": "Street Fighter II pinball machine translite",
+    "opdbId": "G5BYQ-MQdBV",
+    "ipdbLink": "https://www.ipdb.org/machine.cgi?id=2403",
+    "pinballMapDateAdded": "2026-12-20"
+  },
+  {
     "id": "the-addams-family",
     "name": "The Addams Family",
     "manufacturer": "Bally",
@@ -217,6 +216,17 @@
     "opdbId": "Grx8Y-MKNe9",
     "ipdbLink": "https://www.ipdb.org/machine.cgi?id=1000",
     "pinballMapDateAdded": "2026-08-18"
+  },
+  {
+    "id": "the-simpsons-pinball-party",
+    "name": "The Simpsons Pinball Party",
+    "manufacturer": "Stern",
+    "manufacturerSlug": "stern",
+    "year": 2003,
+    "imageAlt": "The Simpsons Pinball Party pinball machine translite",
+    "opdbId": "GRvBL-MP3Ev",
+    "ipdbLink": "https://www.ipdb.org/machine.cgi?id=4674",
+    "pinballMapDateAdded": "2026-12-20"
   },
   {
     "id": "venom-pro",

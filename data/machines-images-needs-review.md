@@ -25,10 +25,24 @@ and either add it via a future override file or fix the OPDB captions.
 - OPDB ID: `GEL0V-MyN8E-A1Dkr`
 - Reason: OPDB search for GEL0V-MyN8E-A1Dkr did not resolve to a machine page (https://opdb.org/search?q=GEL0V-MyN8E-A1Dkr)
 
+## Street Fighter II
+
+- Manufacturer: Gottlieb
+- Year: 1993
+- OPDB ID: `G5BYQ-MQdBV`
+- Reason: OPDB search for G5BYQ-MQdBV did not resolve to a machine page (https://opdb.org/search?q=G5BYQ-MQdBV)
+
 ## The Addams Family
 
 - Manufacturer: Bally
 - Year: 1992
 - OPDB ID: `G4ODR-MDXEy`
 - Reason: OPDB search for G4ODR-MDXEy did not resolve to a machine page (https://opdb.org/search?q=G4ODR-MDXEy)
+
+## The Simpsons Pinball Party
+
+- Manufacturer: Stern
+- Year: 2003
+- OPDB ID: `GRvBL-MP3Ev`
+- Reason: OPDB search for GRvBL-MP3Ev did not resolve to a machine page (https://opdb.org/search?q=GRvBL-MP3Ev)
 
